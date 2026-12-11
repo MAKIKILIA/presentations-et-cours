@@ -10,10 +10,11 @@ Les réponses sont utilisées uniquement pour préparer le module. Ne mettez pas
 ---
 
 ## 1. Identité
+Présent au cours du 11 Décembre à 14h
+- Nom et prénom :makikilia sihali
+- Adresse e-mail (université) :makikilia.sihali@etu.univ-tlse2.fr
 
-- Nom et prénom :
-- Adresse e-mail (université) :
-- Année : [ ] M1 &nbsp;&nbsp; [ ] M2
+- Année : [ ] M1 ; [ ] M2
 - Groupe de TD (si connu) :
 
 présent au cours de du 11 décembre 
